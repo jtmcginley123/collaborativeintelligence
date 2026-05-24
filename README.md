@@ -1,1 +1,1 @@
-# collaborativeintelligence
+# Collaborative Intelligence
